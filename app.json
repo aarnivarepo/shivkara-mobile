@@ -1,0 +1,57 @@
+{
+  "expo": {
+    "name": "Shivkara AI",
+    "slug": "shivkara-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/launcher-mascot.png",
+    "owner": "aarniva",
+    "userInterfaceStyle": "light",
+    "backgroundColor": "#FFFFFF",
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "ai.shivkara.mobile",
+      "buildNumber": "1",
+      "infoPlist": {
+        "ITSAppUsesNonExemptEncryption": false,
+        "NSCameraUsageDescription": "Take photos to add to your Shivkara business.",
+        "NSPhotoLibraryUsageDescription": "Choose photos to add to your Shivkara business."
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/launcher-mascot-android.png",
+        "backgroundColor": "#F5EFF8"
+      },
+      "package": "ai.shivkara.mobile",
+      "versionCode": 1
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "single",
+      "favicon": "./assets/launcher-mascot-192.png"
+    },
+    "plugins": [
+      "expo-font",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#FFFFFF",
+          "image": "./assets/nandi-brand-icon.png",
+          "imageWidth": 152
+        }
+      ],
+      "expo-video",
+      "@config-plugins/react-native-webrtc",
+      ["expo-audio", { "microphonePermission": "Allow Shivkara AI to listen for Hello Nandi and record voice commands while the AI Agent is open.", "recordAudioAndroid": true, "enableBackgroundPlayback": false }],
+      ["expo-speech-recognition", { "microphonePermission": "Allow Shivkara AI to listen for Hello Nandi and record voice commands while the AI Agent is open.", "speechRecognitionPermission": "Allow Shivkara AI to recognize Hello Nandi while the AI Agent is open." }],
+      ["expo-image-picker", { "photosPermission": "Choose photos and videos for your Shivkara Media Library.", "microphonePermission": false }]
+    ],
+    "scheme": "shivkara",
+    "extra": {
+      "eas": {
+        "projectId": "8073b827-7351-4607-ba99-7c3ca5cbb222"
+      }
+    }
+  }
+}
